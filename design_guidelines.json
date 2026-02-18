@@ -1,0 +1,191 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "MediSync",
+      "tagline": "Universal Health Record Aggregation Platform",
+      "tone": "Trustworthy, Secure, Modern, Efficient",
+      "aesthetic": "Modern Clinical - Clean lines, generous whitespace, subtle gradients, glassmorphism accents"
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed text-slate-600 dark:text-slate-300",
+        "caption": "text-sm text-slate-500 dark:text-slate-400"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F766E",
+          "foreground": "#FFFFFF",
+          "50": "#F0FDFA",
+          "100": "#CCFBF1",
+          "500": "#14B8A6",
+          "600": "#0D9488",
+          "700": "#0F766E",
+          "900": "#134E4A"
+        },
+        "secondary": {
+          "DEFAULT": "#4F46E5",
+          "foreground": "#FFFFFF",
+          "50": "#EEF2FF",
+          "500": "#6366F1",
+          "600": "#4F46E5",
+          "900": "#312E81"
+        },
+        "accent": {
+          "DEFAULT": "#F43F5E",
+          "foreground": "#FFFFFF",
+          "50": "#FFF1F2",
+          "500": "#F43F5E",
+          "600": "#E11D48"
+        },
+        "background": {
+          "light": "#F8FAFC",
+          "dark": "#0F172A"
+        },
+        "surface": {
+          "light": "#FFFFFF",
+          "dark": "#1E293B"
+        }
+      },
+      "usage": {
+        "primary_action": "bg-teal-700 hover:bg-teal-800 text-white shadow-lg shadow-teal-700/20",
+        "secondary_action": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 shadow-sm",
+        "emergency_action": "bg-rose-500 hover:bg-rose-600 text-white shadow-lg shadow-rose-500/30 animate-pulse-slow",
+        "success_state": "bg-emerald-50 text-emerald-700 border-emerald-200",
+        "warning_state": "bg-amber-50 text-amber-700 border-amber-200",
+        "error_state": "bg-red-50 text-red-700 border-red-200"
+      }
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "px-4 md:px-8 lg:px-12",
+        "section_gap": "py-16 md:py-24",
+        "card_padding": "p-6 md:p-8"
+      },
+      "radius": {
+        "default": "rounded-xl",
+        "button": "rounded-lg",
+        "card": "rounded-2xl"
+      },
+      "shadows": {
+        "card": "shadow-[0_2px_8px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300",
+        "floating": "shadow-[0_12px_32px_rgba(0,0,0,0.12)]",
+        "inner": "shadow-inner"
+      }
+    },
+    "components": {
+      "buttons": {
+        "base": "inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-10 px-4 py-2",
+        "variants": {
+          "default": "bg-primary text-primary-foreground hover:bg-primary/90",
+          "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+          "ghost": "hover:bg-accent hover:text-accent-foreground",
+          "link": "text-primary underline-offset-4 hover:underline"
+        }
+      },
+      "cards": {
+        "base": "bg-card text-card-foreground rounded-xl border border-border/50 shadow-sm",
+        "interactive": "cursor-pointer hover:border-primary/50 hover:shadow-md transition-all duration-300"
+      },
+      "inputs": {
+        "base": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      }
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_landing": {
+        "url": "https://images.unsplash.com/photo-1758691462749-a95ce1bd7f96?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBkb2N0b3IlMjBwYXRpZW50JTIwY29uc3VsdGF0aW9uJTIwdGFibGV0fGVufDB8fHx8MTc3MTM5MDkwNXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Doctor consulting patient with tablet",
+        "usage": "Landing page hero section, split layout right side"
+      },
+      "team_section": {
+        "url": "https://images.unsplash.com/photo-1755189118414-14c8dacdb082?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwyfHxkb2N0b3JzJTIwYW5kJTIwbnVyc2VzJTIwZ3JvdXAlMjBwb3J0cmFpdCUyMGhvc3BpdGFsfGVufDB8fHx8MTc3MTM5MDkyMXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Diverse medical team portrait",
+        "usage": "About us or Hospital registration page hero"
+      },
+      "hospital_building": {
+        "url": "https://images.unsplash.com/photo-1764885518098-781b23d50e7f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBob3NwaXRhbCUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3IlMjBnbGFzc3xlbnwwfHx8fDE3NzEzOTA5MjN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Modern hospital building exterior",
+        "usage": "Hospital dashboard background or login page side image"
+      },
+      "abstract_bg": {
+        "url": "https://images.unsplash.com/photo-1615770949303-a4eb0ba7aa2e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBob3NwaXRhbCUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3IlMjBnbGFzc3xlbnwwfHx8fDE3NzEzOTA5MjN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Abstract glass architecture",
+        "usage": "Subtle background texture for cards or headers"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "recommendations": {
+        "patient": "User, HeartPulse, FileText, ShieldCheck",
+        "doctor": "Stethoscope, Activity, ClipboardList, Key",
+        "hospital": "Building2, UploadCloud, Users, Database",
+        "emergency": "Siren, AlertTriangle, QrCode"
+      }
+    }
+  },
+  "implementation_strategies": {
+    "dashboard_layout": {
+      "type": "Bento Grid",
+      "structure": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "areas": {
+        "sidebar": "hidden md:block md:col-span-2 lg:col-span-2",
+        "main_content": "col-span-1 md:col-span-10 lg:col-span-10",
+        "widgets": {
+          "timeline": "col-span-full lg:col-span-8 row-span-2",
+          "emergency_card": "col-span-full lg:col-span-4 bg-rose-50 border-rose-100",
+          "quick_actions": "col-span-full lg:col-span-4 grid grid-cols-2 gap-4"
+        }
+      }
+    },
+    "animations": {
+      "library": "framer-motion",
+      "presets": {
+        "fade_in": {
+          "initial": { "opacity": 0, "y": 20 },
+          "animate": { "opacity": 1, "y": 0 },
+          "transition": { "duration": 0.4 }
+        },
+        "stagger_container": {
+          "hidden": { "opacity": 0 },
+          "show": {
+            "opacity": 1,
+            "transition": {
+              "staggerChildren": 0.1
+            }
+          }
+        }
+      }
+    },
+    "accessibility": {
+      "contrast": "Ensure text meets WCAG AA (4.5:1). Use slate-600+ on white.",
+      "focus_states": "ring-2 ring-teal-500 ring-offset-2",
+      "semantic_html": "Use <main>, <nav>, <article>, <section> appropriately."
+    }
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Use generic 'hospital blue' (#007bff) as primary.",
+      "Use pure black (#000000) for text; use slate-900 instead.",
+      "Create dense, cluttered interfaces. Use whitespace generously.",
+      "Use 'Inter' for headings. Use 'Manrope' or 'Plus Jakarta Sans'."
+    ],
+    "must_do": [
+      "Implement a dark mode toggle but prioritize light mode for trust.",
+      "Use 'sonner' for toast notifications.",
+      "Add 'data-testid' to all interactive elements.",
+      "Ensure mobile responsiveness for emergency access features."
+    ]
+  }
+}
